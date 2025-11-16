@@ -1,0 +1,11 @@
+backend/
+static/
+*.pyc
+__pycache__/
+venv/
+.env
+.env.local
+node_modules/
+.DS_Store
+*.log
+
